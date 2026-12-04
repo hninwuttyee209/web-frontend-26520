@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title id="title">ひだまりパンのロゴ</title>
+  <circle cx="60" cy="60" r="55" fill="#fff1d4"/>
+  <circle cx="60" cy="60" r="47" fill="none" stroke="#8b5a2b" stroke-width="2" stroke-dasharray="2 4"/>
+  <path d="M28 71c0-17 13-30 31-30s33 13 33 30v9H28z" fill="#d98d3d" stroke="#8b5a2b" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M35 64c7 3 13 3 20 0s13-3 20 0 11 3 15 1M43 53l5 8m13-12 2 10m13-6 5 9" fill="none" stroke="#fff0cd" stroke-width="3" stroke-linecap="round"/>
+  <path d="M60 25v-8m-17 13-6-6m40 6 6-6m-32 9-4-2m28 2 4-2" fill="none" stroke="#f2b544" stroke-width="3" stroke-linecap="round"/>
+  <path d="M31 88h58" stroke="#8b5a2b" stroke-width="2" stroke-linecap="round"/>
+</svg>

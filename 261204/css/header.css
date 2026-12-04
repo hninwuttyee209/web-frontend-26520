@@ -1,0 +1,41 @@
+/* Shared fixed header and navigation */
+:root {
+  --brown: #8b5a2b;
+  --accent: #f2b544;
+  --cream: #fff8ef;
+  --ink: #3d332a;
+  --muted: #766b61;
+  --line: #eadbc9;
+  --white: #fff;
+  --shadow: 0 12px 35px rgba(83, 54, 27, .09);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+body { margin: 0; color: var(--ink); background: var(--cream); font-family: "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; line-height: 1.8; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+.site-header { position: fixed; z-index: 20; inset: 0 0 auto; height: 82px; background: rgba(255, 248, 239, .96); border-bottom: 1px solid rgba(139, 90, 43, .12); backdrop-filter: blur(12px); }
+.header-inner { width: min(1160px, calc(100% - 56px)); height: 100%; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--brown); text-decoration: none; font-family: "Kiwi Maru", "Yu Gothic", sans-serif; font-size: 1.28rem; font-weight: 500; line-height: 1.15; white-space: nowrap; }
+.brand img { width: 48px; height: 48px; }
+.brand small { display: block; margin-top: 4px; font: 600 .57rem/1 "Noto Sans JP", sans-serif; letter-spacing: .18em; }
+.global-nav { display: flex; align-items: center; gap: clamp(18px, 3vw, 42px); }
+.global-nav a { position: relative; color: var(--ink); text-decoration: none; font-size: .91rem; font-weight: 500; transition: color .2s ease, background .2s ease, transform .2s ease; }
+.global-nav a:not(.nav-reserve)::after { position: absolute; right: 0; bottom: -7px; left: 0; height: 2px; content: ""; background: var(--accent); transform: scaleX(0); transform-origin: right; transition: transform .2s ease; }
+.global-nav a:hover { color: var(--brown); }
+.global-nav a:not(.nav-reserve):hover::after { transform: scaleX(1); transform-origin: left; }
+.global-nav .nav-reserve { padding: 10px 21px; color: var(--white); background: var(--brown); border-radius: 999px; }
+.global-nav .nav-reserve:hover { background: #70451f; transform: translateY(-2px); }
+@media (max-width: 680px) {
+  html { scroll-padding-top: 116px; }
+  .site-header { height: auto; min-height: 104px; }
+  .header-inner { width: calc(100% - 30px); min-height: 104px; padding: 9px 0 10px; flex-direction: column; justify-content: center; gap: 7px; }
+  .brand { gap: 7px; font-size: 1.05rem; }
+  .brand img { width: 36px; height: 36px; }
+  .brand small { font-size: .49rem; }
+  .global-nav { width: 100%; justify-content: center; gap: clamp(10px, 4vw, 24px); }
+  .global-nav a { font-size: .76rem; white-space: nowrap; }
+  .global-nav .nav-reserve { padding: 5px 11px; }
+}
+@media (max-width: 360px) { .global-nav { gap: 8px; } .global-nav a { font-size: .7rem; } }
