@@ -856,6 +856,16 @@
   text-decoration: none;
 }
 
+.footer-nav__link--current {
+  padding: 3px 12px;
+  color: var(--color-brown-dark);
+  background: var(--color-accent);
+  border-radius: 999px;
+  font-size: .8rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
 .footer-nav__link:hover {
   color: var(--color-accent);
 }
