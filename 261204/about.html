@@ -1,106 +1,140 @@
 ﻿<!doctype html>
 <html lang="ja">
-
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="株式会社まちの灯の理念、スタッフ、事業所情報をご紹介します。">
+  <meta name="description" content="ひだまりパンのこと、パン教室の料金、スタッフと店舗へのアクセスをご案内します。">
   <title>お店について｜ひだまりパン</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
-
-<body>
+<body class="page">
   <header class="site-header">
-    <div class="header-inner">
-      <a class="site-name" href="index.html"> <strong>ひだまりパン</strong></a>
-      <nav class="main-nav" aria-label="メインナビゲーション">
-        <a href="index.html">トップ</a>
-        <a href="index.html#cards">カードの見出し</a>
-        <a class="current" href="about.html" aria-current="page">お店について</a>
-        <a href="index.html#contact">予約など</a>
+    <div class="site-header__inner">
+      <a class="site-header__brand" href="index.html">ひだまりパン</a>
+      <nav class="site-nav" aria-label="メインナビゲーション">
+        <a class="site-nav__link" href="index.html">トップ</a>
+        <a class="site-nav__link" href="index.html#popular">人気のパン</a>
+        <a class="site-nav__link--current" href="about.html" aria-current="page">お店について</a>
+        <a class="site-nav__link--reserve" href="index.html#contact">ご予約</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="page-banner">
-      <div class="content-width">
-        <h1>お店について</h1>
-        <p>街と人のあいだに、あたたかなつながりを。</p>
+  <main class="page__main">
+    <section class="page-banner" aria-labelledby="page-title">
+      <div class="page-banner__inner">
+        <p class="page-banner__eyebrow">ABOUT US</p>
+        <h1 class="page-banner__title" id="page-title">お店について</h1>
+        <p class="page-banner__text">街と人のあいだに、あたたかなつながりを。</p>
+        <p class="page-banner__intro">ひだまりパンは、地域の皆さまに親しまれる小さなベーカリーです。地元の素材を取り入れながら、毎朝店内でパンを焼いています。パン作りを楽しむ教室も開催しています。</p>
       </div>
     </section>
 
-    <section class="section section-muted" aria-labelledby="about-staff-title">
-      <div class="content-width">
+    <section class="section--muted" aria-labelledby="pricing-title">
+      <div class="section__inner">
         <div class="section-heading">
-          <h2 id="about-staff-title">スタッフ</h2>
-          <p>地域の皆さまと同じ目線で、ひとつずつ形にします。</p>
+          <p class="section-heading__eyebrow">BAKING CLASS</p>
+          <h2 class="section-heading__title" id="pricing-title">パン教室の料金</h2>
+          <p class="section-heading__text">目的に合わせてお選びいただけます。</p>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th class="data-table__heading" scope="col">コース</th>
+                <th class="data-table__heading--price" scope="col">料金</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="data-table__row">
+                <th class="data-table__label" scope="row">体験レッスン</th>
+                <td class="data-table__cell--price">2,500円</td>
+              </tr>
+              <tr class="data-table__row">
+                <th class="data-table__label" scope="row">マンスリー（月4回）</th>
+                <td class="data-table__cell--price">8,800円</td>
+              </tr>
+              <tr class="data-table__row">
+                <th class="data-table__label" scope="row">親子レッスン</th>
+                <td class="data-table__cell--price">3,500円</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">材料費込みの料金です。開催日程はお問い合わせフォームからご確認ください。</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="staff-title">
+      <div class="section__inner">
+        <div class="section-heading">
+          <p class="section-heading__eyebrow">OUR STAFF</p>
+          <h2 class="section-heading__title" id="staff-title">スタッフ</h2>
         </div>
         <div class="staff-grid">
           <article class="staff-card">
-            <div class="card-content"> </div>
-            <div>
-              <p class="staff-role">代表・企画</p>
-              <h3>佐藤 はるか</h3>
-              <p>対話の中から、その街らしい魅力や次の一歩を見つけることを大切にしています。</p>
+            <div class="staff-card__avatar--one" aria-hidden="true">佐</div>
+            <div class="staff-card__copy">
+              <p class="staff-card__role">店主・パン職人</p>
+              <h3 class="staff-card__name">佐藤 はるか</h3>
+              <p class="staff-card__text">毎日食べても飽きない、やさしい味のパンを焼いています。</p>
             </div>
           </article>
           <article class="staff-card">
-            <div class="card-content"> </div>
-            <div>
-              <p class="staff-role">デザイン・広報</p>
-              <h3>田中 みのり</h3>
-              <p>地域の人やお店の想いが届くよう、伝え方や見せ方を一緒に考えます。</p>
+            <div class="staff-card__avatar--two" aria-hidden="true">田</div>
+            <div class="staff-card__copy">
+              <p class="staff-card__role">パン教室講師</p>
+              <h3 class="staff-card__name">田中 みのり</h3>
+              <p class="staff-card__text">パン作りの楽しさを、わかりやすくお伝えします。</p>
             </div>
           </article>
-
         </div>
       </div>
     </section>
-    <section class="section content-width business-info" aria-labelledby="business-title">
-      <div class="section-heading align-left">
-      </div>
-      <div class="info-table-wrap">
-        <table class="info-table">
-          <tbody>
-            <tr>
-              <th scope="row">店名</th>
-              <td>ひだまりパン</td>
-            </tr>
-            <tr>
-              <th scope="row">住所</th>
-              <td>東京都○○区○○ 1-2-3 <small>（編集用サンプル住所）</small></td>
-            </tr>
-            <tr>
-              <th scope="row">最寄り駅</th>
-              <td>○○駅から徒歩5分 <small>（編集用サンプル）</small></td>
-            </tr>
-            <tr>
-              <th scope="row">営業時間</th>
-              <td>平日 9:00〜17:00</td>
-            </tr>
-            <tr>
-              <th scope="row">定休日</th>
-              <td>土曜日・日曜日・祝日</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-    <section class="section section-muted about-cta">
-      <div class="content-width">
-        <a class="button" href="index.html#contact">お問い合わせはこちら <span aria-hidden="true">→</span></a>
+
+    <section class="section--muted" aria-labelledby="access-title">
+      <div class="section__inner">
+        <div class="section-heading">
+          <p class="section-heading__eyebrow">ACCESS</p>
+          <h2 class="section-heading__title" id="access-title">アクセス</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table--access">
+            <tbody>
+              <tr class="data-table__row"><th class="data-table__label" scope="row">住所</th><td class="data-table__cell">東京都ひだまり市1-2-3</td></tr>
+              <tr class="data-table__row"><th class="data-table__label" scope="row">最寄り駅</th><td class="data-table__cell">ひだまり駅 東口から徒歩2分</td></tr>
+              <tr class="data-table__row"><th class="data-table__label" scope="row">営業時間</th><td class="data-table__cell">7:00〜18:00</td></tr>
+              <tr class="data-table__row"><th class="data-table__label" scope="row">定休日</th><td class="data-table__cell">月曜日</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner content-width"><a class="site-name" href="index.html"><strong>ひだまりパン</strong></a>
-      <nav class="footer-nav" aria-label="フッターナビゲーション"><a href="index.html">トップ</a><a
-          href="index.html#cards">カードの見出し</a><a href="about.html">お店について</a><a href="index.html#contact">予約など</a></nav>
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <a class="site-footer__name" href="index.html">ひだまりパン</a>
+        <p class="site-footer__tagline">毎日に、焼きたてのぬくもりを。</p>
+      </div>
+      <div class="site-footer__details">
+        <h2 class="site-footer__heading">店舗情報</h2>
+        <p class="site-footer__text">東京都ひだまり市1-2-3</p>
+        <p class="site-footer__text">ひだまり駅 東口から徒歩2分</p>
+        <p class="site-footer__text">営業時間 7:00〜18:00</p>
+      </div>
+      <nav class="footer-nav" aria-label="フッターナビゲーション">
+        <a class="footer-nav__link" href="index.html#top">トップ</a>
+        <a class="footer-nav__link" href="index.html#popular">人気のパン</a>
+        <a class="footer-nav__link" href="about.html" aria-current="page">お店について</a>
+        <a class="footer-nav__link" href="index.html#contact">ご予約</a>
+      </nav>
     </div>
-    <p class="copyright">© 2026 ひだまりパン</p>
+    <p class="site-footer__copyright">© 2026 ひだまりパン</p>
   </footer>
 </body>
-
 </html>
+
+
+
