@@ -109,11 +109,11 @@
   padding-top: 68px;
 }
 
-.hero {
+.page__main-hero {
   background: linear-gradient(120deg, var(--color-cream), var(--color-pale-gold));
 }
 
-.hero__inner {
+.page__main-hero__inner {
   display: grid;
   width: min(1120px, calc(100% - 80px));
   min-height: 296px;
@@ -124,7 +124,7 @@
   padding: 24px 0;
 }
 
-.hero__copy {
+.page__main-hero__copy {
   max-width: 520px;
 }
 
@@ -136,7 +136,7 @@
   letter-spacing: .2em;
 }
 
-.hero__title {
+.page__main-hero__title {
   margin: 0 0 20px;
   color: var(--color-brown);
   font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
@@ -170,7 +170,7 @@
   background: var(--color-brown-hover);
 }
 
-.page__main-button__arrow {
+.button__arrow {
   color: var(--color-accent);
   font-size: 1.2rem;
 }
@@ -400,10 +400,10 @@
   display: flex;
   min-height: 100px;
   flex-direction: column;
-  padding: 8px 10px;
+  padding: 14px 16px;
   background: var(--color-white);
-  border-radius: 14px;
-  box-shadow: var(--shadow-card);
+  border: 1px solid var(--color-line);
+  border-radius: 10px;
 }
 
 .review-card__quote {
