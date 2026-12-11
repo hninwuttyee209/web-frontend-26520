@@ -522,7 +522,6 @@
 
 .contact-form {
   padding: 0;
-  background: var(--color-white);
 }
 
 .contact-form__field {
@@ -780,7 +779,7 @@
 .staff-card__role {
   margin: 0 0 2px;
   color: var(--color-muted);
-  font-size: .72rem;
+  font-size: 2rem;
 }
 
 .staff-card__name {
