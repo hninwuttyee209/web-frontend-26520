@@ -339,8 +339,9 @@
 .bread-card__category {
   margin: 0 0 5px;
   color: var(--color-muted);
-  font-size: .72rem;
+  font-size: 1rem;
   letter-spacing: .08em;
+  font-weight: bold;
 }
 
 .bread-card__title {
@@ -348,7 +349,7 @@
   color: var(--color-brown);
   font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
   font-size: 1.15rem;
-  font-weight: 600;
+  font-weight: 200;
 }
 
 .bread-card__text {
