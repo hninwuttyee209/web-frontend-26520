@@ -728,7 +728,7 @@
 .staff-grid {
   display: grid;
   max-width: 920px;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
   margin: 0 auto;
 }
@@ -779,7 +779,7 @@
 .staff-card__role {
   margin: 0 0 2px;
   color: var(--color-muted);
-  font-size: 2rem;
+  font-size: 1.5rem;
 }
 
 .staff-card__name {
