@@ -14,10 +14,10 @@
     <div class="site-header__inner">
       <a class="site-header__brand" href="index.html">ひだまりパン</a>
       <nav class="site-header-nav" aria-label="メインナビゲーション">
-        <a class="site-header-nav__link--current" href="index.html" aria-current="page">トップ</a>
+        <a class="site-header-nav__link site-header-nav__link--current" href="index.html" aria-current="page">トップ</a>
         <a class="site-header-nav__link" href="#popular">人気のパン</a>
         <a class="site-header-nav__link" href="about.html">お店について</a>
-        <a class="site-header-nav__link--reserve" href="#contact">ご予約</a>
+        <a class="site-header-nav__link site-header-nav__link--reserve" href="#contact">ご予約</a>
       </nav>
     </div>
   </header>
@@ -28,8 +28,8 @@
         <div class="page__main-hero__copy">
           <h1 class="page__main-hero__title" id="hero-title">焼きたての、いい匂いを。</h1>
           <p class="page__main-hero__text">毎朝6時から焼いています。駅から歩いて2分の、小さなパン屋です。</p>
-          <a class="page__main-button--primary" href="#contact">
-            予約をする <span class="button__arrow" aria-hidden="true">→</span>
+          <a class="page__main-button page__main-button--primary" href="#contact">
+            予約する <span class="button__arrow" aria-hidden="true">→</span>
           </a>
         </div>
         <div class="page__main-hero__art" role="img" aria-label="焼きたてパンをイメージしたイラスト">
@@ -47,8 +47,8 @@
         </div>
         <div class="bread-grid">
           <article class="bread-card">
-            <div class="bread-card__art" role="img" aria-label="食パンのイラスト">
-              <span class="bread-card__shape--loaf" aria-hidden="true"></span>
+            <div class="bread-card__art" role="img" aria-label="塩バターロールのイラスト">
+              <span class="bread-card__shape bread-card__shape--loaf" aria-hidden="true"></span>
             </div>
             <div class="bread-card__body">
               <p class="bread-card__category">塩バターロール</p>
@@ -56,10 +56,10 @@
               <p class="bread-card__price">¥180</p>
             </div>
           </article>
-          <article class="bread-card">
+          <article class="bread-card bread-card--popular">
             <div class="bread-card__art" role="img" aria-label="クロワッサンのイラスト">
-              <span class="bread-card__badge--popular">人気</span>
-              <span class="bread-card__shape--croissant" aria-hidden="true"></span>
+              <span class="bread-card__badge bread-card__badge--popular">人気</span>
+              <span class="bread-card__shape bread-card__shape--croissant" aria-hidden="true"></span>
             </div>
             <div class="bread-card__body">
               <p class="bread-card__category">クロワッサン</p>
@@ -68,8 +68,8 @@
             </div>
           </article>
           <article class="bread-card">
-            <div class="bread-card__art" role="img" aria-label="メロンパンのイラスト">
-              <span class="bread-card__shape--melon" aria-hidden="true"></span>
+            <div class="bread-card__art" role="img" aria-label="あんぱんのイラスト">
+              <span class="bread-card__shape bread-card__shape--melon" aria-hidden="true"></span>
             </div>
             <div class="bread-card__body">
               <p class="bread-card__category">あんぱん</p>
@@ -118,15 +118,15 @@
         </div>
         <ul class="news-list">
           <li class="news-list__item">
-            <time class="news-list__date" datetime="2026.11.20">2026.11.20</time>
+            <time class="news-list__date" datetime="2026-11-20">2026.11.20</time>
             <p class="news-list__text">年末年始の営業日のお知らせ</p>
           </li>
           <li class="news-list__item">
-            <time class="news-list__date" datetime="2026.11.03">2026.11.03</time>
+            <time class="news-list__date" datetime="2026-11-03">2026.11.03</time>
             <p class="news-list__text">冬季限定のシュトーレンをはじめました。</p>
           </li>
           <li class="news-list__item">
-            <time class="news-list__date" datetime="2026.10.01">2026.10.01</time>
+            <time class="news-list__date" datetime="2026-10-01">2026.10.01</time>
             <p class="news-list__text">パン教室の11月の予約を受け付けています。</p>
           </li>
         </ul>
