@@ -112,7 +112,7 @@
   background: linear-gradient(120deg, var(--color-cream), var(--color-pale-gold));
 }
 
-.page__main-hero__inner {
+.page__main-hero-inner {
   display: grid;
   width: min(1120px, calc(100% - 80px));
   min-height: 296px;
@@ -123,7 +123,7 @@
   padding: 24px 0;
 }
 
-.page__main-hero__copy {
+.page__main-hero-copy {
   max-width: 520px;
 }
 
@@ -135,7 +135,7 @@
   letter-spacing: .2em;
 }
 
-.page__main-hero__title {
+.page__main-hero-title {
   margin: 0 0 20px;
   color: var(--color-brown);
   font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
@@ -144,7 +144,7 @@
   line-height: 1.4;
 }
 
-.page__main-hero__text {
+.page__main-hero-text {
   margin: 0 0 28px;
   color: var(--color-muted);
   font-size: .95rem;
@@ -174,7 +174,7 @@
   font-size: 1.2rem;
 }
 
-.page__main-hero__art {
+.page__main-hero-art {
   position: relative;
   display: grid;
   min-height: 200px;
@@ -185,7 +185,7 @@
   border-radius: 18px;
 }
 
-.page__main-hero__sun {
+.page__main-hero-sun {
   position: absolute;
   top: 35px;
   right: 42px;
@@ -195,7 +195,7 @@
   border-radius: 50%;
 }
 
-.page__main-hero__loaf {
+.page__main-hero-loaf {
   position: relative;
   z-index: 1;
   width: min(60%, 330px);
@@ -207,7 +207,7 @@
   transform: rotate(-5deg);
 }
 
-.page__main-hero__caption {
+.page__main-hero-caption {
   position: absolute;
   right: 20px;
   bottom: 16px;
@@ -892,7 +892,7 @@
     gap: 8px 14px;
   }
 
-  .page__main-hero__inner {
+  .page__main-hero-inner {
     gap: 25px;
   }
 
@@ -948,7 +948,7 @@
     padding-top: 120px;
   }
 
-  .page__main-hero__inner {
+  .page__main-hero-inner {
     width: calc(100% - 36px);
     min-height: 0;
     grid-template-columns: 1fr;
@@ -956,19 +956,19 @@
     padding: 48px 0;
   }
 
-  .page__main-hero__copy {
+  .page__main-hero-copy {
     text-align: center;
   }
 
-  .page__main-hero__title {
+  .page__main-hero-title {
     font-size: clamp(2.4rem, 11vw, 3.2rem);
   }
 
-  .page__main-hero__text {
+  .page__main-hero-text {
     font-size: .87rem;
   }
 
-  .page__main-hero__art {
+  .page__main-hero-art {
     min-height: 270px;
   }
 
